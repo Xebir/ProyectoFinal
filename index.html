@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PokéMarket — Cartas Pokémon</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#">
+      <div class="logo-ball"></div>
+      <span class="logo-text">PokéMarket</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#tienda">Tienda</a></li>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#promociones">Ofertas</a></li>
+        <li><a href="#subastas">Subastas</a></li>
+        <li><a href="#footer">Contacto</a></li>
+        <li><a href="#" class="btn-cart">🛒 Carrito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">⚡ La Tienda Pokémon #1 de España</span>
+    <h1>Atrapa las Mejores Cartas</h1>
+    <p>Compra, vende y subasta cartas Pokémon únicas. Desde cartas sueltas hasta cajas selladas de edición especial.</p>
+    <div class="hero-btns">
+      <a href="#tienda" class="btn-primary">Ver Tienda</a>
+      <a href="#subastas" class="btn-secondary">Ver Subastas 🔥</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TIENDA ========== -->
+<section id="tienda">
+  <div class="section-inner">
+    <h2 class="section-title reveal">🃏 Tienda de Cartas</h2>
+    <p class="section-subtitle reveal">Más de 5,000 cartas disponibles — actualizamos stock cada semana</p>
+
+    <div class="tabs reveal">
+      <button class="tab active">Todos</button>
+      <button class="tab">Cartas Sueltas</button>
+      <button class="tab">Sobres</button>
+      <button class="tab">Cajas</button>
+      <button class="tab">Holográficas</button>
+      <button class="tab">Ex / GX</button>
+    </div>
+
+    <div class="cards-grid">
+
+      <!-- Card 1 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-electric">⚡</div>
+        <div class="card-info">
+          <span class="badge-rare">⭐ Rara</span>
+          <div class="card-name">Pikachu VMAX</div>
+          <div class="card-type">Eléctrico • Promo Especial</div>
+          <div class="card-footer">
+            <span class="card-price">€24,99</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-fire">🔥</div>
+        <div class="card-info">
+          <div class="card-name">Charizard GX</div>
+          <div class="card-type">Fuego • Hidden Fates</div>
+          <div class="card-footer">
+            <span class="card-price">€89,99</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-water">💧</div>
+        <div class="card-info">
+          <span class="badge-rare">✨ Holo</span>
+          <div class="card-name">Blastoise EX</div>
+          <div class="card-type">Agua • Base Set</div>
+          <div class="card-footer">
+            <span class="card-price">€34,50</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-grass">🌿</div>
+        <div class="card-info">
+          <div class="card-name">Venusaur V</div>
+          <div class="card-type">Planta • Sword & Shield</div>
+          <div class="card-footer">
+            <span class="card-price">€18,00</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-psychic">🔮</div>
+        <div class="card-info">
+          <span class="badge-rare">⭐ Ultra Rara</span>
+          <div class="card-name">Mewtwo EX</div>
+          <div class="card-type">Psíquico • Base Set 2</div>
+          <div class="card-footer">
+            <span class="card-price">€149,99</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card-item reveal">
+        <div class="card-img bg-dragon">🐉</div>
+        <div class="card-info">
+          <div class="card-name">Rayquaza VSTAR</div>
+          <div class="card-type">Dragón • Evolving Skies</div>
+          <div class="card-footer">
+            <span class="card-price">€55,00</span>
+            <button class="btn-add">+ Carrito</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CATEGORÍAS ========== -->
+<section id="categorias">
+  <div class="section-inner">
+    <h2 class="section-title reveal">📦 Categorías</h2>
+    <p class="section-subtitle reveal">Encuentra exactamente lo que buscas</p>
+    <div class="cat-grid">
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">🃏</div>
+        <h3>Cartas Sueltas</h3>
+        <p>Completa tu colección con cartas individuales. Desde comunes hasta las más raras del mercado.</p>
+        <span class="cat-count">+3,200 cartas</span>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">📦</div>
+        <h3>Sobres</h3>
+        <p>La emoción de abrir un sobre. Todas las expansiones disponibles, selladas de fábrica.</p>
+        <span class="cat-count">+80 expansiones</span>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">🎁</div>
+        <h3>Cajas de Sobres</h3>
+        <p>Cajas completas selladas. La mejor opción para coleccionistas y para regalar.</p>
+        <span class="cat-count">+45 cajas</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROMOCIONES ========== -->
+<section id="promociones">
+  <div class="section-inner">
+    <h2 class="section-title reveal">🏷️ Promociones</h2>
+    <p class="section-subtitle reveal">Ofertas limitadas — ¡No te las pierdas!</p>
+
+    <div class="promo-banner reveal">
+      <div class="promo-text">
+        <h3>⚡ Flash Sale de Fin de Semana</h3>
+        <p>Este fin de semana, todos los sobres de la colección Scarlet & Violet con descuento especial. ¡Stock limitado!</p>
+        <a href="#tienda" class="btn-primary" style="margin-top:1rem; display:inline-block; font-size:0.95rem;">
+          Ver Sobres en Oferta →
+        </a>
+      </div>
+      <div class="promo-discount">-30%</div>
+    </div>
+
+    <div class="promo-grid">
+
+      <div class="promo-card reveal">
+        <div class="promo-emoji">📦</div>
+        <div>
+          <h4>Compra 3 sobres, lleva 1 gratis</h4>
+          <span>Válido en toda la colección base</span><br/>
+          <span class="promo-tag">Hasta agotar stock</span>
+        </div>
+      </div>
+
+      <div class="promo-card reveal">
+        <div class="promo-emoji">🚚</div>
+        <div>
+          <h4>Envío gratis +50€</h4>
+          <span>En pedidos superiores a 50€ — España peninsular</span><br/>
+          <span class="promo-tag">Siempre activo</span>
+        </div>
+      </div>
+
+      <div class="promo-card reveal">
+        <div class="promo-emoji">🎁</div>
+        <div>
+          <h4>Pack Sorpresa Pokémon</h4>
+          <span>5 cartas raras por solo €9,99</span><br/>
+          <span class="promo-tag">Tiempo limitado</span>
+        </div>
+      </div>
+
+      <div class="promo-card reveal">
+        <div class="promo-emoji">💎</div>
+        <div>
+          <h4>Miembro Premium</h4>
+          <span>10% de descuento en todas tus compras</span><br/>
+          <span class="promo-tag">Suscripción mensual</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== SUBASTAS ========== -->
+<section id="subastas">
+  <div class="section-inner">
+    <h2 class="section-title reveal">🔨 Subastas en Vivo</h2>
+    <p class="section-subtitle reveal">Puja por cartas únicas y ediciones exclusivas</p>
+
+    <div class="auction-grid">
+
+      <!-- Auction 1 -->
+      <div class="auction-card reveal">
+        <div class="auction-img bg-fire">
+          🔥
+          <span class="live-badge"><span class="live-dot"></span> EN VIVO</span>
+        </div>
+        <div class="auction-body">
+          <div class="auction-name">Charizard 1ª Edición PSA 10</div>
+          <div class="auction-stats">
+            <div>
+              <div class="label">Puja actual</div>
+              <div class="value">€2,450</div>
+            </div>
+            <div>
+              <div class="label">Pujas</div>
+              <div class="value">37 pujas</div>
+            </div>
+          </div>
+          <div class="timer">⏱️ Termina en <strong id="t1">02:14:38</strong></div>
+          <button class="btn-bid">🔨 Pujar Ahora</button>
+        </div>
+      </div>
+
+      <!-- Auction 2 -->
+      <div class="auction-card reveal">
+        <div class="auction-img bg-electric">
+          ⚡
+          <span class="live-badge"><span class="live-dot"></span> EN VIVO</span>
+        </div>
+        <div class="auction-body">
+          <div class="auction-name">Pikachu Illustrator — Trophy Card</div>
+          <div class="auction-stats">
+            <div>
+              <div class="label">Puja actual</div>
+              <div class="value">€8,900</div>
+            </div>
+            <div>
+              <div class="label">Pujas</div>
+              <div class="value">62 pujas</div>
+            </div>
+          </div>
+          <div class="timer">⏱️ Termina en <strong id="t2">00:45:12</strong></div>
+          <button class="btn-bid">🔨 Pujar Ahora</button>
+        </div>
+      </div>
+
+      <!-- Auction 3 -->
+      <div class="auction-card reveal">
+        <div class="auction-img bg-psychic">
+          🔮
+          <span class="live-badge" style="background:#457B9D;">🕐 Próximo</span>
+        </div>
+        <div class="auction-body">
+          <div class="auction-name">Caja Sellada — Neo Genesis 1999</div>
+          <div class="auction-stats">
+            <div>
+              <div class="label">Precio inicial</div>
+              <div class="value">€1,200</div>
+            </div>
+            <div>
+              <div class="label">Empieza en</div>
+              <div class="value">6h 30m</div>
+            </div>
+          </div>
+          <div class="timer" style="border-color:rgba(69,123,157,0.3); background:rgba(69,123,157,0.1);">
+            📅 Mañana a las <strong style="color:#7FB3CC;">10:00 AM</strong>
+          </div>
+          <button class="btn-bid" style="background:#457B9D;">🔔 Notificarme</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a class="logo" href="#" style="margin-bottom:0.5rem; display:inline-flex;">
+          <div class="logo-ball"></div>
+          <span class="logo-text" style="margin-left:0.6rem">PokéMarket</span>
+        </a>
+        <p>Tu tienda de confianza para comprar, vender y subastar cartas Pokémon desde 2018. Autenticidad garantizada en cada carta.</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" title="Instagram">📸</a>
+          <a class="social-btn" href="#" title="Twitter / X">🐦</a>
+          <a class="social-btn" href="#" title="YouTube">▶️</a>
+          <a class="social-btn" href="#" title="Discord">💬</a>
+          <a class="social-btn" href="#" title="TikTok">🎵</a>
+        </div>
+      </div>
+
+      <!-- Tienda -->
+      <div class="footer-col">
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#tienda">Cartas Sueltas</a></li>
+          <li><a href="#categorias">Sobres</a></li>
+          <li><a href="#categorias">Cajas</a></li>
+          <li><a href="#subastas">Subastas</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+        </ul>
+      </div>
+
+      <!-- Info -->
+      <div class="footer-col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#">Sobre Nosotros</a></li>
+          <li><a href="#">Cómo Comprar</a></li>
+          <li><a href="#">Cómo Vender</a></li>
+          <li><a href="#">Autenticidad</a></li>
+          <li><a href="#">Envíos y Devoluciones</a></li>
+          <li><a href="#">Política de Privacidad</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto -->
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>Calle Gran Vía 42, 3ºA<br/>28013 Madrid, España</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <a href="tel:+34912345678">+34 912 345 678</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📱</span>
+          <a href="tel:+34612345678">+34 612 345 678 (WhatsApp)</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <a href="mailto:hola@pokemarket.es">hola@pokemarket.es</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🕐</span>
+          <span>Lun–Vie: 10:00 – 20:00<br/>Sáb: 10:00 – 14:00</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 <span>PokéMarket</span>. Todos los derechos reservados. Pokémon y sus personajes son marcas registradas de Nintendo / Creatures / GAME FREAK.</p>
+      <p>Hecho con <span>⚡</span> en Madrid</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
